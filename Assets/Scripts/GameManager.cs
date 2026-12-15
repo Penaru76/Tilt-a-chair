@@ -55,6 +55,9 @@ public class GameManager : MonoBehaviour
     }
 
     public void AddScore(int points) => Score += points;
-    public void RegisterTrap() => Score -= 5;
+    public void RegisterTrap()
+{
+    Score = Mathf.Max(0, Score - 5);
+}
     public void RegisterLost() { }
 }
